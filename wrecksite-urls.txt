@@ -1,0 +1,21 @@
+# Wrecksite.eu — Plymouth dive site database wrecks
+# 17 entries; IDs from scrape_wrecksite.py WRECKS dict
+# Note: these pages are client-rendered (JavaScript required)
+# Use fetch_pages.py with --site wrecksite
+https://www.wrecksite.eu/wreck.aspx?574
+https://www.wrecksite.eu/wreck.aspx?77416
+https://www.wrecksite.eu/wreck.aspx?4783
+https://www.wrecksite.eu/wreck.aspx?544
+https://www.wrecksite.eu/wreck.aspx?534
+https://www.wrecksite.eu/wreck.aspx?78094
+https://www.wrecksite.eu/wreck.aspx?1723
+https://www.wrecksite.eu/wreck.aspx?555
+https://www.wrecksite.eu/wreck.aspx?538
+https://www.wrecksite.eu/wreck.aspx?77855
+https://www.wrecksite.eu/wreck.aspx?78138
+https://www.wrecksite.eu/wreck.aspx?77632
+https://www.wrecksite.eu/wreck.aspx?77284
+https://www.wrecksite.eu/wreck.aspx?77309
+https://www.wrecksite.eu/wreck.aspx?77310
+https://www.wrecksite.eu/wreck.aspx?9973
+https://www.wrecksite.eu/wreck.aspx?136468

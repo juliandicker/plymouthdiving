@@ -1,0 +1,44 @@
+# Plymouth Sound Divers — individual dive site pages
+# 29 entries scraped from https://www.plymouthdivers.org.uk/divesites/
+# Use fetch_pages.py with --site generic
+
+# Wrecks 10–30m
+https://www.plymouthdivers.org.uk/persier/
+https://www.plymouthdivers.org.uk/divesites/225-2/
+https://www.plymouthdivers.org.uk/divesites/scylla/
+https://www.plymouthdivers.org.uk/divesites/jel/
+https://www.plymouthdivers.org.uk/divesites/elk/
+
+# Reefs 10–50m
+https://www.plymouthdivers.org.uk/divesites/east-rutts/
+https://www.plymouthdivers.org.uk/eddystone/
+https://www.plymouthdivers.org.uk/firestone-bay-scuba-diving/
+https://www.plymouthdivers.org.uk/divesites/179-2/
+https://www.plymouthdivers.org.uk/divesites/182-2/
+https://www.plymouthdivers.org.uk/divesites/hilsea/
+https://www.plymouthdivers.org.uk/divesites/mewstone-ledges/
+https://www.plymouthdivers.org.uk/divesites/drop-off/
+https://www.plymouthdivers.org.uk/salcombe-reefs/
+https://www.plymouthdivers.org.uk/divesites/233-2/
+https://www.plymouthdivers.org.uk/west-rutts/
+
+# Wrecks 30–50m
+https://www.plymouthdivers.org.uk/skaala/
+https://www.plymouthdivers.org.uk/totnes-castle-2/
+https://www.plymouthdivers.org.uk/divesites/maine/
+https://www.plymouthdivers.org.uk/hms-foyle/
+https://www.plymouthdivers.org.uk/divesites/oregon/
+
+# Inland
+https://www.plymouthdivers.org.uk/delphy-pool-inland-diving-site/
+
+# Deep wrecks 50m+
+https://www.plymouthdivers.org.uk/divesites/ambassador/
+https://www.plymouthdivers.org.uk/divesites/charlwood/
+https://www.plymouthdivers.org.uk/east-point/
+https://www.plymouthdivers.org.uk/not-the-stockforce/
+
+# North Cornwall wrecks
+https://www.plymouthdivers.org.uk/pandora/
+https://www.plymouthdivers.org.uk/princess-royal/
+https://www.plymouthdivers.org.uk/ss-zone/

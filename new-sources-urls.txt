@@ -1,0 +1,9 @@
+# New sources — not yet scraped (from data-gaps.md)
+# These are listing/directory pages, not individual wreck pages.
+# Scraping these will identify new sites to add to dive-sites.md.
+# Use fetch_pages.py with --site generic
+https://shipsproject.org/sportwrecks.html
+https://plymouthdivingcentre.co.uk/go-diving/dive-sites-wrecks-reefs-shore-dives-plymouth-east-cornwall-southwest-devon
+https://www.gooddive.com/uk-diving/plymouth-diving.htm
+https://www.aquanauts.co.uk/blogs/news/where-to-go-scuba-diving-in-around-plymouth
+https://www.divesitedirectory.co.uk/uk_england_south_west_plymouth.html

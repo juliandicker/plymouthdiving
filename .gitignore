@@ -1,0 +1,23 @@
+# Large research files — never deploy
+pdfs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Azure Functions local settings (may contain keys)
+web/api/*/local.settings.json
