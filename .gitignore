@@ -21,3 +21,7 @@ desktop.ini
 
 # Azure Functions local settings (may contain keys)
 web/api/*/local.settings.json
+
+# CI-generated copies (synced by GitHub Actions, not tracked)
+web/dive-sites.md
+web/images/

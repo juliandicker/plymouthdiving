@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plymouth Dive Sites</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header-inner">
+      <h1>Plymouth Dive Sites</h1>
+      <p class="app-subtitle">Plymouth Sound &amp; surrounding waters</p>
+    </div>
+  </header>
+
+  <div class="filter-bar">
+    <div class="filter-bar-inner">
+      <div class="search-wrap">
+        <input type="search" id="search" placeholder="Search sites, wrecks, locations…" autocomplete="off">
+      </div>
+      <div class="filters">
+        <select id="filter-type" aria-label="Filter by type">
+          <option value="">All types</option>
+          <option value="Wreck">Wrecks</option>
+          <option value="Reef">Reefs</option>
+          <option value="Shore">Shore dives</option>
+        </select>
+        <select id="filter-grade" aria-label="My qualification">
+          <option value="">Any grade</option>
+          <option value="1">Ocean Diver</option>
+          <option value="2">Sports Diver</option>
+          <option value="3">Dive Leader</option>
+          <option value="4">Advanced Diver</option>
+        </select>
+        <select id="filter-depth" aria-label="Filter by depth">
+          <option value="">Any depth</option>
+          <option value="shallow">Shallow (&lt;30m)</option>
+          <option value="medium">Medium (30–50m)</option>
+          <option value="deep">Deep (50m+)</option>
+        </select>
+        <select id="filter-tidal" aria-label="Filter by tidal">
+          <option value="">Any tidal</option>
+          <option value="any">Non-tidal</option>
+          <option value="tidal">Tidal dependent</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <main class="main-content">
+    <div class="results-bar">
+      <span id="results-count"></span>
+      <span id="status"></span>
+    </div>
+    <div id="sites-container" class="sites-grid"></div>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

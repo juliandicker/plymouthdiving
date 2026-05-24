@@ -1,0 +1,9 @@
+{
+  "mimeTypes": {
+    ".md": "text/plain"
+  },
+  "navigationFallback": {
+    "rewrite": "/index.html",
+    "exclude": ["/images/*", "/css/*", "/js/*", "/*.md", "/*.json"]
+  }
+}
